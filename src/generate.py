@@ -66,7 +66,8 @@ def probes(r, n=200):
     return rows
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--seed',type=int,default=42); ap.add_argument('--tokens',type=int,default=1_000_000); ap.add_argument('--out',type=Path,default=Path('data')); args=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--seed',type=int,default=42); ap.add_argument('--tokens',type=int,default=1_000_000); ap.add_argument('--out', type=Path, default=Path(
+        '../data')); args=ap.parse_args()
     r=random.Random(args.seed); out=args.out; out.mkdir(parents=True,exist_ok=True)
     seen=set(); train=[]; val=[]
     # Unique full passages, with identical per-stage token budgets.

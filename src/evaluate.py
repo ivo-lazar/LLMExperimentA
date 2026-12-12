@@ -5,13 +5,13 @@ from collections import defaultdict
 from pathlib import Path
 import torch
 from train import device_for, load
-from data_utils import read_rows
+from src.data_utils import read_rows
 
 @torch.no_grad()
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('checkpoint', type=Path)
-    p.add_argument('--data', type=Path, default=Path('data'))
+    p.add_argument('--data', type=Path, default=Path('../data'))
     p.add_argument('--batch', type=int, default=32)
     p.add_argument('--device', default='auto')
     p.add_argument('--threads', type=int, default=4)

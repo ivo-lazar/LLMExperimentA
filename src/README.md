@@ -62,6 +62,13 @@ python generate.py --seed 42 --tokens 1000000 --out data_new
 
 The dataset is a synthetic template pilot, not natural English. Exact train/validation passage separation does not eliminate template shortcuts. Reasoning probes are held out from training. No claim of learned reasoning is made from the smoke test.
 
+## Evaluation
+Run detailed evaluation with following script:
+
+```bash
+python evaluate_detailed.py runs/v02_random --data ../experiment_a_v02/data --device cuda --out runs/v02_detailed
+```
+
 ## Verification
 
 CPU self-test passed on all input files, including padding, future-token visibility, gradient and optimizer update, masking, ablation and vocabulary/context checks. A 64-example one-epoch training smoke test, checkpoint loading, trace export, and evaluation of all 2,000 reasoning probes completed. No full training run or GTX 1050 Ti benchmark was performed.

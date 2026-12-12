@@ -9,7 +9,7 @@ from statistics import mean, median
 
 import torch
 from train import device_for, load
-from data_utils import read_rows
+from src.data_utils import read_rows
 
 METRICS = ('forced_accuracy', 'full_accuracy', 'pair_accuracy', 'full_pair_accuracy',
            'mean_margin', 'median_margin', 'mean_rank', 'mean_reciprocal_rank',
@@ -118,7 +118,7 @@ def evaluate(checkpoint, rows, vocab, args, device, destination):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('checkpoint', type=Path, help='One .pt checkpoint or directory containing epoch_*.pt')
-    p.add_argument('--data', type=Path, default=Path('data'))
+    p.add_argument('--data', type=Path, default=Path('../data'))
     p.add_argument('--out', type=Path, required=True, help='New output directory (must not exist)')
     p.add_argument('--batch', type=int, default=32)
     p.add_argument('--device', default='auto')

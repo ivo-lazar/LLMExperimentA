@@ -9,7 +9,7 @@ import torch
 from torch.nn import functional as F
 from torch.utils.data import DataLoader
 from model import Config, Transformer
-from data_utils import Tokenizer, read_rows, mask_batch
+from src.data_utils import Tokenizer, read_rows, mask_batch
 
 
 def device_for(name):
@@ -48,7 +48,7 @@ def load(path, device):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--data', type=Path, default=Path('data'))
+    p.add_argument('--data', type=Path, default=Path('../data'))
     p.add_argument('--out', type=Path, default=Path('runs/random'))
     p.add_argument('--epochs', type=int, default=10)
     p.add_argument('--batch', type=int, default=32)
