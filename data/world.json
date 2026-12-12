@@ -1,0 +1,311 @@
+{
+  "objects": {
+    "coin": {
+      "size_cm": 2,
+      "weight_g": 5,
+      "category": "money",
+      "purpose": "paying"
+    },
+    "ring": {
+      "size_cm": 3,
+      "weight_g": 8,
+      "category": "jewelry",
+      "purpose": "wearing"
+    },
+    "key": {
+      "size_cm": 6,
+      "weight_g": 15,
+      "category": "tool",
+      "purpose": "opening"
+    },
+    "shell": {
+      "size_cm": 7,
+      "weight_g": 22,
+      "category": "natural",
+      "purpose": "collecting"
+    },
+    "apple": {
+      "size_cm": 8,
+      "weight_g": 150,
+      "category": "food",
+      "purpose": "eating"
+    },
+    "cup": {
+      "size_cm": 10,
+      "weight_g": 200,
+      "category": "vessel",
+      "purpose": "drinking"
+    },
+    "stone": {
+      "size_cm": 11,
+      "weight_g": 800,
+      "category": "natural",
+      "purpose": "collecting"
+    },
+    "block": {
+      "size_cm": 12,
+      "weight_g": 250,
+      "category": "toy",
+      "purpose": "building"
+    },
+    "ball": {
+      "size_cm": 14,
+      "weight_g": 120,
+      "category": "toy",
+      "purpose": "playing"
+    },
+    "spoon": {
+      "size_cm": 15,
+      "weight_g": 30,
+      "category": "tool",
+      "purpose": "eating"
+    },
+    "brush": {
+      "size_cm": 16,
+      "weight_g": 60,
+      "category": "tool",
+      "purpose": "cleaning"
+    },
+    "pencil": {
+      "size_cm": 18,
+      "weight_g": 10,
+      "category": "tool",
+      "purpose": "writing"
+    },
+    "sock": {
+      "size_cm": 20,
+      "weight_g": 25,
+      "category": "clothing",
+      "purpose": "wearing"
+    },
+    "book": {
+      "size_cm": 22,
+      "weight_g": 450,
+      "category": "reading",
+      "purpose": "reading"
+    },
+    "bottle": {
+      "size_cm": 25,
+      "weight_g": 300,
+      "category": "vessel",
+      "purpose": "drinking"
+    },
+    "plate": {
+      "size_cm": 27,
+      "weight_g": 550,
+      "category": "vessel",
+      "purpose": "eating"
+    },
+    "hat": {
+      "size_cm": 30,
+      "weight_g": 90,
+      "category": "clothing",
+      "purpose": "wearing"
+    },
+    "toy": {
+      "size_cm": 35,
+      "weight_g": 400,
+      "category": "toy",
+      "purpose": "playing"
+    }
+  },
+  "heldout_pairs": {
+    "size": [
+      [
+        "apple",
+        "stone"
+      ],
+      [
+        "ball",
+        "sock"
+      ],
+      [
+        "block",
+        "book"
+      ],
+      [
+        "block",
+        "brush"
+      ],
+      [
+        "book",
+        "cup"
+      ],
+      [
+        "book",
+        "shell"
+      ],
+      [
+        "bottle",
+        "cup"
+      ],
+      [
+        "bottle",
+        "hat"
+      ],
+      [
+        "bottle",
+        "shell"
+      ],
+      [
+        "bottle",
+        "sock"
+      ],
+      [
+        "bottle",
+        "spoon"
+      ],
+      [
+        "brush",
+        "cup"
+      ],
+      [
+        "brush",
+        "sock"
+      ],
+      [
+        "coin",
+        "key"
+      ],
+      [
+        "cup",
+        "key"
+      ],
+      [
+        "hat",
+        "shell"
+      ],
+      [
+        "hat",
+        "stone"
+      ],
+      [
+        "key",
+        "pencil"
+      ],
+      [
+        "key",
+        "sock"
+      ],
+      [
+        "key",
+        "spoon"
+      ],
+      [
+        "ring",
+        "shell"
+      ],
+      [
+        "sock",
+        "stone"
+      ],
+      [
+        "sock",
+        "toy"
+      ],
+      [
+        "spoon",
+        "stone"
+      ]
+    ],
+    "weight": [
+      [
+        "apple",
+        "book"
+      ],
+      [
+        "apple",
+        "plate"
+      ],
+      [
+        "ball",
+        "block"
+      ],
+      [
+        "ball",
+        "cup"
+      ],
+      [
+        "ball",
+        "pencil"
+      ],
+      [
+        "block",
+        "pencil"
+      ],
+      [
+        "block",
+        "sock"
+      ],
+      [
+        "book",
+        "shell"
+      ],
+      [
+        "book",
+        "spoon"
+      ],
+      [
+        "bottle",
+        "plate"
+      ],
+      [
+        "brush",
+        "plate"
+      ],
+      [
+        "coin",
+        "cup"
+      ],
+      [
+        "coin",
+        "key"
+      ],
+      [
+        "coin",
+        "pencil"
+      ],
+      [
+        "coin",
+        "plate"
+      ],
+      [
+        "coin",
+        "spoon"
+      ],
+      [
+        "cup",
+        "key"
+      ],
+      [
+        "pencil",
+        "shell"
+      ],
+      [
+        "pencil",
+        "sock"
+      ],
+      [
+        "pencil",
+        "toy"
+      ],
+      [
+        "plate",
+        "spoon"
+      ],
+      [
+        "ring",
+        "toy"
+      ],
+      [
+        "sock",
+        "stone"
+      ],
+      [
+        "sock",
+        "toy"
+      ]
+    ]
+  },
+  "scope": "Canonical prototypes; game comparisons apply only to colored instances in a scene."
+}

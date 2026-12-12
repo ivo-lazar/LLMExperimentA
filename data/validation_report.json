@@ -1,0 +1,18 @@
+{
+  "movement_passages_checked": 5723,
+  "canonical_comparisons_checked": 14143,
+  "local_comparison_passages_checked": 2845,
+  "persistent_attributes_checked": 12194,
+  "train_validation_exact_overlap": 0,
+  "heldout_canonical_pair_violations": 0,
+  "contradictory_canonical_comparisons": 0,
+  "completed_test_exact_overlap": 0,
+  "unique_test_prompts": 2096,
+  "test_pairs": 1048,
+  "max_sequence_tokens_including_specials": 51,
+  "training_pair_coverage": {
+    "size": 129,
+    "weight": 129
+  },
+  "status": "PASS"
+}

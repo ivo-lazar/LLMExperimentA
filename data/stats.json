@@ -1,0 +1,19 @@
+{
+  "version": "0.2",
+  "seed": 42,
+  "train_passages": 37459,
+  "train_tokens": 1000024,
+  "validation_passages": 372,
+  "validation_tokens": 10040,
+  "vocabulary_including_special_tokens": 106,
+  "test_probes": 2096,
+  "test_tasks": {
+    "comparison_three_hops": 400,
+    "movement_two_steps": 400,
+    "object_persistence": 400,
+    "persistent_size": 48,
+    "persistent_weight": 48,
+    "property_binding": 400,
+    "spatial_inverse": 400
+  }
+}
